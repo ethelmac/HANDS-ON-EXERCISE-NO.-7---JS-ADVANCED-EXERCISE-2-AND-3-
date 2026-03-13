@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript 2</title>
+    <style>
+        body { font-family: Arial, Helvetica, sans-serif; padding: 20px; }
+        .controls { margin: 20px 0; padding: 10px; background: #f4f4f4; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Javascript Web Output #2</h1>
+    <table id="tblInput">
+        <tr>
+            <td width="45%"><label>First Name:</label></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label>Middle Name:</label></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label>Last Name:</label></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label>Age:</label></td>
+            <td><input type="number"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td style="padding-top: 15px;">
+                <button id="btnInsertUpdate" value="insert">Insert</button>
+                <button id="btnClear">Clear</button>
+            </td>
+        </tr>
+    </table>
+
+    <div class="controls">
+        <strong>SORT BY: </strong>
+        <select id="sortSelect">
+            <option value="">please select</option>
+            <option value="name">Name (Last Name)</option>
+            <option value="age">Age</option>
+        </select>
+        <button id="btnSaveLocal" style="margin-left: 15px;">Save to Local Storage</button>
+    </div>
+
+    <fieldset>
+        <legend>Records</legend>
+        <p id="status" style="color:red; font-size: 12px;"></p>
+        <table id="tblRecords" style="border-collapse: collapse; margin: auto;"></table>
+    </fieldset>
+
+    <button id="btnClearItems" style="margin-top: 10px;">Clear Records</button>
+    <script src="main.js"></script>
+</body>
+</html>
